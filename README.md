@@ -1,4 +1,4 @@
-<p align="center">
+ sahrul hidayat tullah<p align="center">
   <img src="electron-app/assets/icon_512.png" alt="Prism Logo" width="140" />
 </p>
 <h1 align="center">Prism</h1>
